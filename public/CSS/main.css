@@ -1,0 +1,294 @@
+/* Global */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    /* Background */
+    background-color: whitesmoke;
+}
+
+/* Noticias */
+#noticias {
+    /* Display */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 50px;
+
+    /* Sizing */
+    width: 100%;
+    padding: 2% 2% 0 2%;
+}
+
+#noticias article:nth-child(1) {
+    /* Display */
+    display: flex;
+    /* Sizing */
+    width: 100%;
+    /* Border */
+    border-radius: 25px;
+}
+
+/* Noticia principal */
+#noticias article:nth-child(1) img {
+    /* Sizing */
+    width: 1000px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 25px 0 0 25px;
+}
+
+#noticias article:nth-child(1) div {
+    /* Display */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    /* Sizing */
+    width: 500px;
+    height: 500px;
+    padding: 2%;
+    /* Border */
+    border-radius: 0 25px 25px 0;
+    /* Color */
+    background-color: #f0f0f0;
+}
+
+#noticias article:nth-child(1) div h2 {
+    /* Font */
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* Noticias secundarias */
+#noticias article:nth-child(2) {
+    /* Display */
+    display: flex;
+    gap: 20px;
+    /* Sizing */
+    width: 100%;
+}
+
+#noticias article:nth-child(2) div {
+    /* Sizing */
+    width: 33.3%;
+}
+
+#noticias article:nth-child(2) img {
+    /* Sizing */
+    width: 100%;
+    height: 50%;
+    /* Border */
+    border-radius: 25px;
+}
+
+#noticias article:nth-child(2) h2 {
+    /* Sizing */
+    width: 100%;
+    padding: 2% 5%;
+    /* Font */
+    text-align: justify;
+    font-weight: bold;
+    /* Border */
+    border-radius: 0 0 25px 25px;
+}
+
+section>h3 {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+section>h3::before,
+section>h3::after {
+    content: "";
+    flex: 1;
+    border-bottom: 2px solid #c6c6c6;
+}
+
+section>h3::before {
+    margin-right: 10px;
+}
+
+section>h3::after {
+    margin-left: 10px;
+}
+
+/* Proximos Partidos */
+#proximos_partidos {
+    /* Sizing */
+    width: 100%;
+    padding: 0 2% 2% 2%;
+}
+
+#proximos_partidos h3 {
+    /* Font */
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.partido {
+    /* Display */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    /* Sizing */
+    width: 100%;
+    padding: 2%;
+    /* Border */
+    border-radius: 25px;
+    /* Color */
+    background-color: #f0f0f0;
+}
+
+/* Tienda */
+#tienda {
+    /* Sizing */
+    width: 100%;
+    padding: 2%;
+}
+
+#tienda h3 {
+    /* Font */
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.producto {
+    /* Display */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* Sizing */
+    width: 300px;
+    padding: 2%;
+    /* Border */
+    border-radius: 25px;
+    /* Color */
+    background-color: #f0f0f0;
+}
+
+.producto img {
+    /* Sizing */
+    width: 300px;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Equipo */
+#equipo {
+    /* Sizing */
+    width: 100%;
+    padding: 2%;
+}
+
+#equipo h3 {
+    /* Font */
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.jugador {
+    /* Display */
+    display: flex !important;
+    flex-direction: row !important;
+    border: 1px solid #ccc;
+}
+
+.jugador h3 {
+    /* Display */
+    position: absolute;
+    top: 50px;
+    left: 30px;
+}
+
+.jugador p {
+    /* Display */
+    position: absolute;
+    top: 100px;
+    left: 30px;
+    /* Font */
+    color: red;
+    font-size: 20px;
+}
+
+.jugador img {
+    /* Sizing */
+    width: 300px;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* From Uiverse.io by satyamchaudharydev */
+button {
+    --primary-color: #645bff;
+    --secondary-color: #fff;
+    --hover-color: #111;
+    --arrow-width: 10px;
+    --arrow-stroke: 2px;
+    box-sizing: border-box;
+    border: 0;
+    border-radius: 20px;
+    color: var(--secondary-color);
+    padding: 1em 1.8em;
+    background: var(--primary-color);
+    display: flex;
+    transition: 0.2s background;
+    align-items: center;
+    gap: 0.6em;
+    font-weight: bold;
+}
+
+button .arrow-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button .arrow {
+    margin-top: 1px;
+    width: var(--arrow-width);
+    background: var(--primary-color);
+    height: var(--arrow-stroke);
+    position: relative;
+    transition: 0.2s;
+}
+
+button .arrow::before {
+    content: "";
+    box-sizing: border-box;
+    position: absolute;
+    border: solid var(--secondary-color);
+    border-width: 0 var(--arrow-stroke) var(--arrow-stroke) 0;
+    display: inline-block;
+    top: -3px;
+    right: 3px;
+    transition: 0.2s;
+    padding: 3px;
+    transform: rotate(-45deg);
+}
+
+button:hover {
+    background-color: var(--hover-color);
+}
+
+button:hover .arrow {
+    background: var(--secondary-color);
+}
+
+button:hover .arrow:before {
+    right: 0;
+}

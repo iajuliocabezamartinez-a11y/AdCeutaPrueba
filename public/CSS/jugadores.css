@@ -1,0 +1,128 @@
+#alineacion-elegir{
+    /* Display */
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+
+    /* Sizing */
+    margin: 2% 0;
+}
+
+h1{
+    /* Display */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Sizing */
+    width: 100%;
+    /* Font */
+    font-size: 36px;
+    font-weight: bold;
+}
+
+h1{
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+h1::before,
+h1::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid #c6c6c6;
+}
+
+h1::before {
+  margin: 0 20px;
+}
+
+h1::after {
+  margin: 0 20px;
+}
+
+#campo{
+    /* Display */
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    /* Background */
+    background-image: url("../IMG/imagen_2026-03-17_125528379.jpg");
+    background-size: cover;
+    background-position: center;
+    /* Sizing */
+    width: 100%;
+    height: 800px;
+}
+
+#campo>div{
+    /* Display */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.jugador{
+    /* Display */
+    display: none;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* Sizing */
+    width: fit-content;
+    padding: 1% 1%;
+    margin: 1% 0;
+    /* Cursor */
+    cursor: pointer;
+}
+
+.tarjeta_jugador{
+    /* Display */
+    display: flex !important; 
+    flex-direction: row !important;
+    /* Border */
+    /* border: 1px solid #ccc; */
+    /* Background */
+    /* background-color: #f9f9f9;, */
+    
+}
+
+.tarjeta_jugador h3{
+    /* Display */
+    position: relative;
+    top: 10px;
+    left: 10px;
+    text-shadow:
+        -1px -1px 0 white,  
+        1px -1px 0 white,
+        -1px  1px 0 white,
+        1px  1px 0 white;
+}
+
+.tarjeta_jugador p{
+    /* Display */
+    position: relative;
+    top: 15px;
+    left: 10px;
+    /* Font */
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow:
+        -1px -1px 0 white,
+        1px -1px 0 white,
+        -1px  1px 0 white,
+        1px  1px 0 white;
+    }
+
+.tarjeta_jugador img{
+    /* Sizing */
+    width: 100px;
+    height: 100%;
+    object-fit: cover;
+}

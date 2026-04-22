@@ -1,0 +1,220 @@
+/* Globales */
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Header */
+
+header{
+    /* Display */
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    z-index: 1000;
+    /* Position */
+    /* position: sticky;
+    top: 0;
+    left: 0;
+    right: 0; */
+}
+
+header img{
+    /* Sizing */
+    width: 200px;
+}
+
+/* Header Oferta */
+header section:nth-child(1){
+    /* Display */
+    display: flex;
+    justify-content: center;
+    /* Sizing */
+    width: 100%;
+    padding: 0.5% 0;
+    /* Color */
+    background-color: lightcoral;
+    color: white;
+
+}
+
+header section:nth-child(1) a{
+    /* Font */
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+/* Header Navigation */
+header section:nth-child(2){
+    /* Display */
+    display: flex;
+    justify-content: space-evenly;
+    /* Sizing */
+    width: 100%;
+    padding: 1% 0;
+    height: fit-content;
+    /* Color */
+    background-color: black;
+    color: white;
+    /* Font */
+    font-size: 30px;
+}
+
+/* Navigation Links */
+header nav{
+    /* Display */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* Sizing */
+    width: 30%;
+}
+
+header nav a{   
+    /* Font */
+    text-decoration: none;
+    /* Color */
+    color: white;
+}
+
+header nav a:hover{
+    /* Color */
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 4px;
+    transition-duration: .5s;
+}
+
+header i:hover{
+    /* Color */
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 7px;
+    transition-duration: .5s;
+}
+
+header article{
+    /* Display */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* Sizing */
+    width: 10%;
+}
+
+header article a{
+    /* Font */
+    text-decoration: none;
+    /* Color */
+    color: white;
+}   
+
+/* Footer */
+footer{
+    /* Display */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* Sizing */
+    padding: 2%;
+    /* Color */
+    background-color: black;
+    color: white;
+}
+
+footer td{
+    /* Cursor */
+    cursor: pointer;
+}
+
+footer td:hover{
+    /* Color */
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    transition-duration: .5s;
+}
+
+footer article:nth-child(1){
+    /* Display */
+    display: flex;
+    justify-content: space-evenly;
+    /* Sizing */
+    width: 100%;
+    padding: 1% 0;
+}
+
+footer article:nth-child(1) section:nth-child(1){
+    /* Sizing */
+    width: 50%;
+}
+
+footer article:nth-child(1) section:nth-child(1) table{
+    /* Sizing */
+    width: 100%;
+    /* Font */
+    text-align: center;
+}
+
+footer article:nth-child(1) section:nth-child(1) table th{
+    /* Font */
+    font-size: 20px;
+    font-weight: bold;
+    color: red;
+}
+
+footer article:nth-child(1) section:nth-child(2){
+    /* Display */
+    display: flex;
+    flex-direction: column;
+}
+
+#colaboradores h2{
+    /* Font */
+    text-align: center;
+}
+
+.colaboradores-logos{
+    /* Display */
+    display: flex;
+    justify-content: space-evenly;
+    /* Sizing */
+    width: 100%;
+}
+
+.colaboradores-logos img{
+    /* Sizing */
+    width: 125px;
+}
+
+#redes{
+    /* Display */
+    display: flex;
+    align-self: flex-end;
+}
+
+#redes i{
+    /* Sizing */
+    font-size: 30px;
+    padding: 0 10px;
+    /* Color */
+    color: white;
+}
+
+/* Place Holder */
+footer h2{
+    margin: 0;
+}
+footer img{
+    /* Sizing */
+    width: 70px;
+}
